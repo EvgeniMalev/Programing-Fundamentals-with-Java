@@ -1,0 +1,37 @@
+
+public class Car {
+
+   
+    String brand;
+    String model;
+    int year;
+    int speed;
+
+ 
+    public Car(String brand, String model, int year) {
+        this.brand = brand;
+        this.model = model;
+        this.year = year;
+        this.speed = 0;
+    }
+
+ 
+    public void accelerate(int value) {
+        speed += value;
+        System.out.println("Скорост: " + speed + " km/h");
+    }
+
+
+    public void brake() {
+        speed = 0;
+        System.out.println("Автомобилът спря!");
+    }
+
+   
+    public void displayInfo() {
+        System.out.println("Марка: " + brand);
+        System.out.println("Модел: " + model);
+        System.out.println("Година: " + year);
+        System.out.println("Скорост: " + speed);
+    }
+}
